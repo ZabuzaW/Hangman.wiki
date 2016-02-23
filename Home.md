@@ -7,4 +7,4 @@ Launch **Hangman.java**.
 If the error message
 > Exception in thread "main" java.io.FileNotFoundException: hangmanwords.hangman
 
-appears, make sure the ressources are located beneath the buildpath. In general this is _/Hangman/hangmanwords.hangman_.
+appears, make sure the ressources are located above the buildpath. In general this is _/Hangman/hangmanwords.hangman_.
